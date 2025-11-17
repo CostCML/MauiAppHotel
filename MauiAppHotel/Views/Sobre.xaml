@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.Sobre"
+             BackgroundColor="{StaticResource White}">
+
+    <VerticalStackLayout VerticalOptions="CenterAndExpand"
+                         HorizontalOptions="Center"
+                         Padding="30"
+                         Spacing="25">
+
+        <Label Text="MauiAppHotel"
+               FontSize="45"
+               FontAttributes="Bold"
+               TextColor="{StaticResource Primary}"
+               HorizontalOptions="Center"/>
+
+        <Frame Padding="20"
+               CornerRadius="10"
+               BackgroundColor="{StaticResource Gray100}"
+               HasShadow="True">
+
+            <VerticalStackLayout VerticalOptions="CenterAndExpand"
+                                 Spacing="10">
+
+                <Label Text="Desenvolvimento"
+                       FontFamily="Kalam"
+                       FontSize="Medium"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource Gray600}"
+                       HorizontalOptions="Center"/>
+                <VerticalStackLayout HorizontalOptions="CenterAndExpand" Spacing="5">
+                    <Label Text="Desenvolvedora: Camila Cristina Ribeiro da Costa"
+                           FontFamily="Kalam"
+                           FontSize="Small"
+                           HorizontalOptions="Center"/>
+                    <Label Text="Projeto: App Hotel"
+                           FontFamily="Kalam"
+                           FontSize="Small"
+                           HorizontalOptions="Center"/>
+                    <Label Text="Ano de Desenvolvimento: 2025"
+                           FontFamily="Kalam"
+                           FontSize="Small"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+
+                <BoxView HeightRequest="1" Color="{StaticResource Gray400}" Margin="0, 5"/>
+
+                <Label Text="Tecnologia"
+                       FontFamily="Kalam"
+                       FontSize="Medium"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource Gray600}"
+                       HorizontalOptions="Center"/>
+                <VerticalStackLayout HorizontalOptions="CenterAndExpand" Spacing="5">
+                    <Label Text="Plataforma: .NET MAUI"
+                           FontFamily="Kalam"
+                           FontSize="Small"
+                           HorizontalOptions="Center"/>
+                    <Label Text="Linguagem: C# e XAML"
+                           FontFamily="Kalam"
+                           FontSize="Small"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+            </VerticalStackLayout>
+        </Frame>
+
+        <Button Text="Voltar"
+                Clicked="OnVoltarClicked"
+                BackgroundColor="{StaticResource Primary}"
+                TextColor="White"
+                WidthRequest="150"/>
+
+    </VerticalStackLayout>
+</ContentPage>
